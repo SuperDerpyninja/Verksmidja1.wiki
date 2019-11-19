@@ -1,0 +1,9 @@
+5.1
+i. Ef við tengjum viðnámið við 5v hættir takin að virka.
+ii. GND er notaður sem refrince point fyrir öll merkin(signals). Án þess að hafa refrence point virkar takinn ekki. 
+iii. Upprunaleigi kóðin var
+      `if buttonstate = high
+       set built in LED to high
+       else
+       set built in LED to low`  
+ég breytti bæði high gildunum í low gildi og low í high.           
