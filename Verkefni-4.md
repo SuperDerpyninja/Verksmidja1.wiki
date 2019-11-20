@@ -6,9 +6,9 @@
 
 ### Verkefni 4.2 og 4.3
 <a href="https://github.com/SuperDerpyninja/Verksmidja1/blob/master/Blinko.ino" target="_blank">Kóði fyrir verkafni 4.2</a>
-<a href="https://www.youtube.com/watch?v=KprwLVdepso" target="_blank">Vídíó fyrir verkafni 4.2/a>
+<a href="https://www.youtube.com/watch?v=KprwLVdepso" target="_blank">Vídíó fyrir verkafni 4.2
 
-<a href="https://github.com/SuperDerpyninja/Verksmidja1/blob/master/RGB.ino" target="_blank">Kóði fyrir verkafni 4.3</a>
-<a href="https://www.youtube.com/watch?v=KtU9BtbJXhs" target="_blank">Vídíó fyrir verkafni 4.3/a>
+<a href="https://github.com/SuperDerpyninja/Verksmidja1/blob/master/RGB.ino" target="_blank">Kóði fyrir verkafni 4.3
+<a href="https://www.youtube.com/watch?v=KtU9BtbJXhs" target="_blank">Vídíó fyrir verkafni 4.3
 
 
