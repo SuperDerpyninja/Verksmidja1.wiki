@@ -3,7 +3,10 @@ i. Ef við tengjum viðnámið við 5v hættir takin að virka.
 ii. GND er notaður sem refrince point fyrir öll merkin(signals). Án þess að hafa refrence point virkar takinn ekki. 
 iii. Upprunaleigi kóðin var
       `if buttonstate = high
-       set built in LED to high
+       set built in LED to high` 
        else
        set built in LED to low`  
-ég breytti bæði high gildunum í low gildi og low í high.           
+ég buttonstate = high í buttonstate = low. Það olli því að set built in LED to high var virkt þegar ekki var ýtt á takann og set built in LED to low var virkt þegar ýtt var á takann þannig gerði ég LED peru sem sloknar er ýtt er á takann.
+
+5.2
+i. ADC stendur fyrir analog to digital 
