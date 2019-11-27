@@ -1,6 +1,6 @@
 5.1
 i. Ef við tengjum viðnámið við 5v hættir takin að virka.
-ii. GND er notaður sem refrince point fyrir öll merkin(signals). Án þess að hafa refrence point virkar takinn ekki. 
+ii. GND er notaður sem refrince point eða global ground fyrir öll merkin(signals). Án GND virkar takinn ekki. 
 iii. Upprunaleigi kóðin var
       `if buttonstate = high
        set built in LED to high` 
@@ -9,4 +9,5 @@ iii. Upprunaleigi kóðin var
 ég buttonstate = high í buttonstate = low. Það olli því að set built in LED to high var virkt þegar ekki var ýtt á takann og set built in LED to low var virkt þegar ýtt var á takann þannig gerði ég LED peru sem sloknar er ýtt er á takann.
 
 5.2
-i. ADC stendur fyrir analog to digital input sem breytir komandi analog signal á billinu 0v-5v í tölur á billinu 0-1023.
+i. ADC stendur fyrir analog to digital input sem breytir komandi analog signal á billinu 0v-5v í tölur á billinu 0-1023. Vinna er verið meða analog signals og digital signals.
+ii. Analog pinna er líka hægt að nota sem digital pinna svo þetta virkar þótt við tengjum digital skynjara við analog pinna.
