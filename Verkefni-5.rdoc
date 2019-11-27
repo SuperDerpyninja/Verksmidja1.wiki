@@ -9,9 +9,12 @@ iii. Upprunaleigi kóðin var
 ég buttonstate = high í buttonstate = low. Það olli því að set built in LED to high var virkt þegar ekki var ýtt á takann og set built in LED to low var virkt þegar ýtt var á takann þannig gerði ég LED peru sem sloknar er ýtt er á takann.
 
 5.2
- i. ADC stendur fyrir analog to digital input sem breytir komandi analog signal á billinu 0v-5v í tölur á billinu 0-1023. Vinna er verið meða analog signals og digital signals.
+i. ADC stendur fyrir analog to digital input sem breytir komandi analog signal á billinu 0v-5v í tölur á billinu 0-1023. Vinna er verið meða analog signals og digital signals.
 ii. Analog pinna er líka hægt að nota sem digital pinna svo þetta virkar þótt við tengjum digital skynjara við analog pinna.
 
 5.3
 
-i.
+i. 
+
+5.4
+i.Þar sem útakið er LED pera erum við með gildin 0-255. 0 er off og 255 er 
